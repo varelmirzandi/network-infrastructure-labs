@@ -1,21 +1,16 @@
 # Network Infrastructure & Routing Labs
 
-Dokumentasi topologi jaringan, konfigurasi *routing & switching*, *tunneling*, serta *troubleshooting* untuk **MikroTik RouterOS** dan **Cisco Packet Tracer**.
+Dokumentasi topologi jaringan, konfigurasi *routing & switching*, *access control list* (ACL), *Network Address Translation* (NAT/PAT), serta *troubleshooting* untuk **MikroTik RouterOS** dan **Cisco Packet Tracer**.
 
 ## Struktur Direktori
 - `mikrotik/`
-  - `README.md` — Ringkasan lab dan skrip MikroTik.
-  - `rb951ui-home-lab.md` — Catatan konfigurasi *home lab* pada perangkat MikroTik RB951Ui.
-  - `rb951ui-home-lab.rsc` — Skrip konfigurasi RouterOS (`.rsc`) untuk RB951Ui.
-  - `troubleshooting-checklist.md` — Daftar periksa diagnosis dan perbaikan masalah jaringan.
+  - `rb951ui-home-lab.md` & `rb951ui-home-lab.rsc` — Catatan dan skrip konfigurasi *home lab* RouterOS pada RB951Ui.
+  - `troubleshooting-checklist.md` — Daftar periksa diagnosis dan pemulihan jaringan.
 - `packet-tracer/`
-  - `README.md` — Ringkasan praktikum Cisco Packet Tracer.
-  - `lab-notes.md` — Catatan topologi, *addressing*, ACL, NAT, dan pengujian.
-
-## Cakupan Topik
-- **MikroTik RouterOS:** Konfigurasi awal perangkat, *routing* (*static* & *dynamic*), *firewall*, *home lab*, serta alur *troubleshooting*.
-- **Cisco Packet Tracer:** Perancangan topologi, segmentasi jaringan, *access control list* (ACL), *Network Address Translation* (NAT), dan verifikasi konektivitas.
-
-## Cara Menggunakan Dokumentasi
-- Baca catatan lab (`*.md`) terlebih dahulu untuk memahami skema IP, *interface*, dan tujuan pengujian.
-- Tinjau berkas skrip RouterOS (`mikrotik/rb951ui-home-lab.rsc`) baris per baris sebelum diimpor ke router agar tidak menimpa konfigurasi akses aktif.
+  - `acl-and-nat-labs.md` — Ringkasan konsep dan verifikasi Standard ACL, Extended ACL, Static NAT, Dynamic NAT, dan PAT.
+  - `cli-configurations.md` — Contoh potongan perintah CLI Cisco IOS untuk ACL, Static NAT, Dynamic NAT, dan PAT.
+  - `pkt-topologies-index.md` — Pemetaan skenario topologi Packet Tracer (`prak10.pkt`, `prak11.pkt`, `prak12.pkt`) ke dokumentasi.
+  - `lab-notes.md` — Catatan topologi, *addressing*, dan pengujian.
+- `configs/`
+  - `lab-standards.md` — Konvensi penamaan perangkat, skema *subnet* lab, dan *checklist* verifikasi.
+  - `local-web-lab-notes.md` — Catatan keterkaitan topologi jaringan dengan layanan web/proxy lokal.
